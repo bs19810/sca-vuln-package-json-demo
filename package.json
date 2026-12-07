@@ -1,0 +1,10 @@
+{
+  "name": "sca-vuln-package-json-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Package.json-only fixture with known-vulnerable dependencies for SCA testing",
+  "dependencies": {
+    "lodash": "4.17.20",
+    "minimist": "1.2.5"
+  }
+}
